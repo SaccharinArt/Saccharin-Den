@@ -4,17 +4,17 @@ You may edit and use this code for personal or commercial use.
 This comment must remain at the top in all cases - it will not be visible on final upload.
 */
 
-/*@font-face{
- font-family: 'Impact';
- src: url('https://saccharinart.github.io/Saccharin-Den/AMORIA.otf') format('opentype');
-}*/
+@font-face{
+ font-family: 'NewornUniquen';
+ src: url('https://saccharinart.github.io/Saccharin-Den/NewornUniquen.otf') format('opentype');
+}
 
 body {
 background: url("https://saccharinart.github.io/Saccharin-Den/AutumnGif.gif") fixed;
 background-repeat: no-repeat;
 background-size: cover;
 /*color: #000;*/
-cursor : url('https://saccharinart.github.io/Saccharin-Den/lickilicky s.ani'), default;
+cursor : url('https://saccharinart.github.io/Saccharin-Den/nat261.cur'), default;
 }
 
 .container.main::after{
@@ -48,7 +48,7 @@ z-index: 1000;
 }*/
  
 h1, h3 , .sidebar h3 {
-font-family: 'Impact' !important;
+font-family: 'NewornUniquen' !important;
 color: #190700;
 }
 h1 {
@@ -81,7 +81,7 @@ border-radius: 5px;
 /* Links */
 a, a:hover, a:active, a:visited, a:link{
 color: #190700 !important;
-/*cursor : url('https://saccharinart.github.io/Saccharin-Den/sailor-moon-sailor-pluto-and-space-time-key-cursor-pack_32.png'), pointer;*/
+cursor : url('https://saccharinart.github.io/Saccharin-Den/nat261.cur'), pointer;
 }
 /*.table a:link, .table a:active, .table a:visited, .right a:link, .right a:active, .right a:visited, .bottom a:link, .bottom a:active, .bottom a:visited, .topbar a:link, .topbar a:visited, .topbar a:active, a:link, a:visited, a:active {
 color: #190700;
@@ -138,6 +138,14 @@ color: #190700;
 background: #d06028;
 } 
 
+#silverBeetlesAmt:has(+ img){
+    content: url(https://saccharinart.github.io/Saccharin-Den/ExcelangueShiny.png);
+}
+
+#goldBeetlesAmt:has(+ img){
+    content: url(https://saccharinart.github.io/Saccharin-Den/CoudlangueShiny.png);
+}
+
 /* Sidebar */
   
 .sidebar {
@@ -155,6 +163,40 @@ box-shadow: none;
 background: none;
 box-shadow: inset 0 1px 4px rgba(0, 0, 0, .1);
 -webkit-box-shadow: inset 0 1px 4px rgba(0, 0, 0, .1);
+}
+
+#pageSidebar > div > div > div > a > img {
+    content: url(https://saccharinart.github.io/Saccharin-Den/Coudlangue.png);
+}
+
+#pageSidebar > div > a > h3 > div{
+    content: url(https://saccharinart.github.io/Saccharin-Den/RainbowOne.png);
+    position: absolute;
+    width: 70px;
+    margin-right: 50px;
+    right: -50px;
+    margin-top: -40px;
+    z-index: 1;
+}
+
+#pageSidebar > div > a:nth-child(1) > h3 > div{
+    content: url(https://saccharinart.github.io/Saccharin-Den/RainbowTwo.png);
+    position: absolute;
+    width: 70px;
+    margin-right: 50px;
+    right: -50px;
+    margin-top: -40px;
+    z-index: 1;
+}
+
+#pageSidebar > div > a:nth-child(3) > h3 > div{
+    content: url(https://saccharinart.github.io/Saccharin-Den/RainbowThree.png);
+    position: absolute;
+    width: 70px;
+    margin-right: 50px;
+    right: -50px;
+    margin-top: -40px;
+    z-index: 1;
 }
   
 /*.progress-bar {
@@ -184,9 +226,10 @@ border: none;
     background: #d06028;
 }
   
-.s-chat-message__pinned {
+#chatMessagePinned.s-chat-message__pinned {
 background: #C75922 !important;
 color: #190700 !important;
+border-color: transparent !important;
 }
   
 /*.chat_light, .chat_dark {
@@ -274,7 +317,7 @@ background: #6C2500a8;
 /* About */
 
 #about.table .xlarge.b {
-font-family: 'Impact' !important;
+font-family: 'NewornUniquen' !important;
 }
 
 /* Tables */
@@ -309,7 +352,7 @@ p.center.xlarge{
 }
 
 #player.table .right .center.h3 {
-font-family: 'Impact' !important;
+font-family: 'NewornUniquen' !important;
 margin: 0;
 }
 
