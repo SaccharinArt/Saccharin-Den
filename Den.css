@@ -391,7 +391,7 @@ height: 100%;
 }
 
 #clans img {
-content: url(https://saccharinart.github.io/Saccharin-Den/FoxClans.png);
+content: url(https://saccharinart.github.io/Saccharin-Den/TigerClans.png);
 width: 100%;
 height: 100%;
 }
@@ -417,6 +417,10 @@ border: #EF742F;
 background: #d06028;
 color: #190700;
 border: none;
+}
+
+.mound-grid {
+width: 150px;
 }
 
 .item {
