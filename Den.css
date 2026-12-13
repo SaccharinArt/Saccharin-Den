@@ -411,6 +411,7 @@ border: none;
 background: #0000001F;
 color: #190700;
 }
+
 .lion-image-block {
 border-radius: 100%
 }
@@ -419,18 +420,9 @@ border-radius: 100%
     background: #772b0d;
 }
   
-/*#lion_image {
-border-radius: 25px;
-overflow: hidden;
-border: 1px solid #000;
+#commentBox{
+    background-color: #FFFFFF30;
 }
-  
-.table, .item {
-border: 1px solid #000;
-background: #C4F0CD;
-border-collapse: separate;
-}
- */
 
 /* 
 CSS template originally created and presented by Kraft (#738/#1105)
