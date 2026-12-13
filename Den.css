@@ -167,6 +167,7 @@ box-shadow: inset 0 1px 4px rgba(0, 0, 0, .1);
 
 #pageSidebar > div > div > div > a > img {
     content: url(https://saccharinart.github.io/Saccharin-Den/Coudlangue.png);
+    width: 50px;
 }
 
 #pageSidebar > div > a > h3 > div{
