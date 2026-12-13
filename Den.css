@@ -14,7 +14,7 @@ background: url("https://saccharinart.github.io/Saccharin-Den/AutumnGif.gif") fi
 background-repeat: no-repeat;
 background-size: cover;
 /*color: #000;*/
-cursor : url('https://saccharinart.github.io/Saccharin-Den/sailor-moon-michiru-kaiou-cursor_32.png'), default;
+/*cursor : url('https://saccharinart.github.io/Saccharin-Den/sailor-moon-michiru-kaiou-cursor_32.png'), default;*/
 }
 
 .container.main::after{
@@ -81,7 +81,7 @@ border-radius: 5px;
 /* Links */
 a, a:hover, a:active, a:visited, a:link{
 color: #190700 !important;
-cursor : url('https://saccharinart.github.io/Saccharin-Den/sailor-moon-sailor-pluto-and-space-time-key-cursor-pack_32.png'), pointer;
+/*cursor : url('https://saccharinart.github.io/Saccharin-Den/sailor-moon-sailor-pluto-and-space-time-key-cursor-pack_32.png'), pointer;*/
 }
 /*.table a:link, .table a:active, .table a:visited, .right a:link, .right a:active, .right a:visited, .bottom a:link, .bottom a:active, .bottom a:visited, .topbar a:link, .topbar a:visited, .topbar a:active, a:link, a:visited, a:active {
 color: #190700;
@@ -94,7 +94,7 @@ color: #190700;
 /* Topbar */
   
 .topbar {
-background: #b35f23;
+background: #C75922;
 color: #190700;
 border: none;
 border-bottom-left-radius: 10px;
@@ -102,7 +102,7 @@ border-bottom-right-radius: 10px;
 }
  
 .badge {
-background: #b35f23;
+background: #C75922;
 }
 
 /* Navigational Bar */
@@ -178,10 +178,15 @@ border: none;
 }
 
 .s-chat-message:nth-child(odd) {
-    background: #b35f23;
+    background: #C75922;
 }
 .s-chat-message:nth-child(even) {
     background: #d06028;
+}
+  
+.s-chat-message__pinned {
+background: #C75922;
+color: #190700;
 }
   
 /*.chat_light, .chat_dark {
@@ -254,7 +259,7 @@ background: #6C2500a8;
     align-items: center;
     justify-content: center;
     flex-direction: column;
-    background: #b35f23;
+    background: #C75922;
     border-radius: 25px;
     margin: 15px;
     width: 45%;
@@ -279,7 +284,7 @@ border: none;
 }
 
 .table .top, .table th {
-background: #b35f23;
+background: #C75922;
 color: #190700;
 }
  
@@ -295,7 +300,7 @@ color: #190700;
 }
  
 .table .right, .table .right_odd {
-background: #b35f23;
+background: #C75922;
 color: #190700;
 }
 
