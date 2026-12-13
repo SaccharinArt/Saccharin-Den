@@ -185,8 +185,8 @@ border: none;
 }
   
 .s-chat-message__pinned {
-background: #C75922;
-color: #190700;
+background: #C75922 !important;
+color: #190700 !important;
 }
   
 /*.chat_light, .chat_dark {
@@ -257,7 +257,7 @@ background: #6C2500a8;
 #fraProfileContent > div > div{
     display: flex;
     align-items: center;
-    justify-content: center;
+    /*justify-content: center;*/
     flex-direction: column;
     background: #C75922;
     border-radius: 25px;
