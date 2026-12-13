@@ -138,11 +138,11 @@ color: #190700;
 background: #d06028;
 } 
 
-#silverBeetlesAmt:has(+ img){
+img[src$="icon-beetle-silver.png"]{
     content: url(https://saccharinart.github.io/Saccharin-Den/ExcelangueShiny.png);
 }
 
-#goldBeetlesAmt:has(+ img){
+img[src$="icon-beetle-gold.png"]{
     content: url(https://saccharinart.github.io/Saccharin-Den/CoudlangueShiny.png);
 }
 
@@ -227,7 +227,8 @@ border: none;
 }
   
 #chatMessagePinned.s-chat-message__pinned {
-background: #C75922 !important;
+/*background: linear-gradient(#b74213, #C75922) !important;*/
+background: #b74213 !important;
 color: #190700 !important;
 border-color: transparent !important;
 }
