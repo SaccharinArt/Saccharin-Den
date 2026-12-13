@@ -4,10 +4,10 @@ You may edit and use this code for personal or commercial use.
 This comment must remain at the top in all cases - it will not be visible on final upload.
 */
 
-@font-face{
- font-family: 'Amoria';
+/*@font-face{
+ font-family: 'Impact';
  src: url('https://saccharinart.github.io/Saccharin-Den/AMORIA.otf') format('opentype');
-}
+}*/
 
 body {
 background: url("https://saccharinart.github.io/Saccharin-Den/AutumnGif.gif") fixed;
@@ -48,7 +48,7 @@ z-index: 1000;
 }*/
  
 h1, h3 , .sidebar h3 {
-font-family: 'Amoria' !important;
+font-family: 'Impact' !important;
 color: #190700;
 }
 h1 {
@@ -274,7 +274,7 @@ background: #6C2500a8;
 /* About */
 
 #about.table .xlarge.b {
-font-family: 'Amoria' !important;
+font-family: 'Impact' !important;
 }
 
 /* Tables */
@@ -309,7 +309,7 @@ p.center.xlarge{
 }
 
 #player.table .right .center.h3 {
-font-family: 'Amoria' !important;
+font-family: 'Impact' !important;
 margin: 0;
 }
 
