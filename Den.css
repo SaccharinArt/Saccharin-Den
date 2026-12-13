@@ -49,7 +49,7 @@ z-index: 1000;
  
 h1, h3 , .sidebar h3 {
 font-family: 'Amoria' !important;
-color: #000000;
+color: #190700;
 }
 h1 {
 text-align: left;
@@ -70,7 +70,7 @@ border: none;
 /* Buttons */
 input[type="button"], input[type="submit"], input[type="submit"]:hover {
 background: #d06028;
-color: #000000;
+color: #190700;
 border: 1px solid #000;
 text-shadow: none;
 font-weight: bold;
@@ -80,22 +80,22 @@ border-radius: 5px;
 
 /* Links */
 a, a:hover, a:active, a:visited, a:link{
-color: #000000 !important;
+color: #190700 !important;
 cursor : url('https://saccharinart.github.io/Saccharin-Den/sailor-moon-sailor-pluto-and-space-time-key-cursor-pack_32.png'), pointer;
 }
 /*.table a:link, .table a:active, .table a:visited, .right a:link, .right a:active, .right a:visited, .bottom a:link, .bottom a:active, .bottom a:visited, .topbar a:link, .topbar a:visited, .topbar a:active, a:link, a:visited, a:active {
-color: #000000;
+color: #190700;
 }
   
 .table .top a:link, .table .top a:active, .table .top a:visited, .table th a:link, .table th a:active, .table th a:visited {
-color: #000000;
+color: #190700;
 }*/
 
 /* Topbar */
   
 .topbar {
 background: #b35f23;
-color: #000000;
+color: #190700;
 border: none;
 border-bottom-left-radius: 10px;
 border-bottom-right-radius: 10px;
@@ -109,7 +109,7 @@ background: #b35f23;
   
 .main {
 background: none;
-color: #000000;
+color: #190700;
 border: none;
 box-shadow: none;
 }
@@ -127,14 +127,14 @@ margin-left: -70px;
 }
   
 .navbar-default .navbar-nav > li > a {
-color: #000000;
+color: #190700;
 }
 .navbar-default .navbar-toggle:hover, .navbar-default .navbar-toggle:focus {
 background-color: #d06028;
 }
   
 .navbar-default .navbar-nav li a:hover {
-color: #000000;
+color: #190700;
 background: #d06028;
 } 
 
@@ -146,7 +146,7 @@ background: #6C2500a8;
   
 .col-md-3 .panel {
 background: linear-gradient(#b74213, #712000);
-color: #000000;
+color: #190700;
 border: none;
 box-shadow: none;    
 }
@@ -168,7 +168,7 @@ border: none;
 }
 
 #fra_chatContainer .channelMenu .channelSwitcher {
-    color: #000000;
+    color: #190700;
 }
 #fra_chatContainer .channelMenu .channelSwitcher:hover {
     background: #d06028;
@@ -216,7 +216,7 @@ background:  linear-gradient(#fed38a, #EF742F);
 }
   
 .breadcrumb>.active {
-color: #000000;
+color: #190700;
 }
   
 /*h2, h4, h5, h6, .h1, .h2, .h3, .h4, .h5, .h6 {
@@ -280,23 +280,23 @@ border: none;
 
 .table .top, .table th {
 background: #b35f23;
-color: #000000;
+color: #190700;
 }
  
 .table .left {
 background: linear-gradient(#fed38a, #EF742F);
-color: #000000;
+color: #190700;
 }
 .table .left a {
 background: none;
 }
 div .left a {
-color: #000000;
+color: #190700;
 }
  
 .table .right, .table .right_odd {
 background: #b35f23;
-color: #000000;
+color: #190700;
 }
 
 p.center.xlarge{
@@ -315,22 +315,24 @@ content: url(https://64.media.tumblr.com/513e69fbb03fd5f4f013fbd96fd974b7/tumblr
 
 .cave-grid img, .mound-grid img {
 content: url(https://saccharinart.github.io/Saccharin-Den/Forest2.png);
+width: 100%;
+height: 100%;
 }
 
 .inner-table .right {
 background: #ffffff47;
-color: #000000;
+color: #190700;
 }
  
 div .feature, .cave-grid, div .left, .mound-grid,  .table .bottom,  .table .top, .table th, .item-header, .item-footer {
 background: linear-gradient(#fed38a, #EF742F);
-color: #000000;
+color: #190700;
 border: #EF742F;
 }
 
 .cave-grid, div .left, .mound-grid {
 background: #d06028;
-color: #000000;
+color: #190700;
 border: none;
 }
 
@@ -342,7 +344,7 @@ background: #0000000F;
 .item-header {
 border: none;
 background: #0000001F;
-color: #000000;
+color: #190700;
 }
 .lion-image-block img {
 border-radius: 100%
