@@ -323,7 +323,7 @@ background: #6C2500a8;
     height: 100%;
 }
 #fraProfileContent > div > div > div > br{
-    height: 1rem;
+    margin: 0.4em;
 }
 #fraProfileContent > div > img{
     aspect-ratio: auto;
