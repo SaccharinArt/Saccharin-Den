@@ -51,7 +51,11 @@ h1, h3 , .sidebar h3 {
 font-family: 'Amoria' !important;
 color: #184A59;
 }
-h1, h3 {
+h1 {
+text-align: left;
+font-size: 53px;
+}
+h3 {
 text-align: center;
 }
 .sidebar h3 {
@@ -117,8 +121,9 @@ border: none;
 
 a.navbar-brand > img {
 content: url(https://saccharinart.github.io/Saccharin-Den/LionDenIcon.png);
-height: 95px;
-margin-top: 16px;
+height: 220px;
+margin-top: -26px;
+margin-left: -70px;
 }
   
 .navbar-default .navbar-nav > li > a {
